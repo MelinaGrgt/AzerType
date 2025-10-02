@@ -1,6 +1,3 @@
-let baliseZoneProposition = document.getElementById("zoneProposition");
-console.log(baliseZoneProposition);
-
 function choisirPhrasesOuMots (){
     let choix = prompt('Entrez "Mots" ou "Phrases" selon l\'exercice souhaité:' );
     while ( choix !=="Mots" && choix !=="Phrases"){
